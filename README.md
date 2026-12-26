@@ -2,7 +2,7 @@
 
 AI and Machine Learning student at **Lambton College, Ottawa**, with cybersecurity internship experience. I build machine learning and security tools in Python.
 
-🎯 **Looking for a Summer 2027 co-op (May to August) in AI, data or cybersecurity, in Ottawa or remote.**
+🎯 **Looking for a Summer 2027 co-op (May to August) in AI, data or cybersecurity, in Canada or remote.**
 
 ## Featured projects
 
